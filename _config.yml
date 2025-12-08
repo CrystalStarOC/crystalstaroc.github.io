@@ -5,6 +5,6 @@ theme: just-the-docs
 url: https://crystalstaroc.github.io
 
 aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+  Site Repo: https://github.com/CrystalStarOC/crystalstaroc.github.io
 
 nav_enabled: true
