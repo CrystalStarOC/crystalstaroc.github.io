@@ -1,6 +1,6 @@
 ---
 title: Experiment
-layout: default
+layout: page
 ---
  
 hm...
